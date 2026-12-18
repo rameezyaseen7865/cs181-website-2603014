@@ -34,3 +34,14 @@ footer {
     text-align: center;
     padding: 1rem;
 }
+/* Navigation */
+nav {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--cream);
+    text-decoration: none;
+}
