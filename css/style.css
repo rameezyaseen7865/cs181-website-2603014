@@ -21,6 +21,9 @@ header {
     background-color: var(--brown);
     color: var(--cream);
     padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 /* Main content */
@@ -42,9 +45,22 @@ nav {
     flex-wrap: wrap;
 }
 
-nav a {
+nav a:link {
     color: var(--cream);
     text-decoration: none;
+}
+
+nav a:visited {
+    color: var(--cream);
+}
+
+nav a:hover {
+    color: var(--gold);
+    text-decoration: underline;
+}
+
+nav a:active {
+    color: var(--gold);
 }
 /* Tables */
 table {
