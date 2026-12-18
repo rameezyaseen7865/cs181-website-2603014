@@ -1,1 +1,66 @@
-[]
+[
+    {
+      "id": 1,
+      "name": "Karak Chai",
+      "category": "chai",
+      "price": 120,
+      "image": "images/karak-chai.jpg",
+      "description": "Strong tea boiled with milk and cardamom."
+    },
+    {
+      "id": 2,
+      "name": "Kashmiri Chai",
+      "category": "chai",
+      "price": 180,
+      "image": "images/kashmiri-chai.jpg",
+      "description": "Pink tea with almonds and a hint of salt."
+    },
+    {
+      "id": 3,
+      "name": "Doodh Patti",
+      "category": "chai",
+      "price": 100,
+      "image": "images/doodh-patti.jpg",
+      "description": "Creamy milk tea simmered on a slow flame."
+    },
+    {
+      "id": 4,
+      "name": "Samosa",
+      "category": "snacks",
+      "price": 60,
+      "image": "images/samosa.jpg",
+      "description": "Crispy pastry filled with spiced potatoes."
+    },
+    {
+      "id": 5,
+      "name": "Bun Kabab",
+      "category": "snacks",
+      "price": 150,
+      "image": "images/bun-kabab.jpg",
+      "description": "Soft bun with a juicy kabab and chutney."
+    },
+    {
+      "id": 6,
+      "name": "Vegetable Pakora",
+      "category": "snacks",
+      "price": 90,
+      "image": "images/pakora.jpg",
+      "description": "Fried vegetable fritters, best with hot tea."
+    },
+    {
+      "id": 7,
+      "name": "Gajar Halwa",
+      "category": "desserts",
+      "price": 200,
+      "image": "images/gajar-halwa.jpg",
+      "description": "Sweet carrot pudding with nuts."
+    },
+    {
+      "id": 8,
+      "name": "Kheer",
+      "category": "desserts",
+      "price": 170,
+      "image": "images/kheer.jpg",
+      "description": "Creamy rice pudding with cardamom."
+    }
+  ]
