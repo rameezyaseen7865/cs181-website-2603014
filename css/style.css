@@ -4,6 +4,7 @@
     --brown: #4a2c1a;
     --green: #2f6b4f;
     --gold: #c8863a;
+    --white: #ffffff;
 }
 
 /* Base styles */
@@ -59,4 +60,75 @@ th, td {
 
 th {
     background-color: var(--gold);
+}
+/* Search and filter buttons */
+#search {
+    padding: 0.5rem;
+    border: 1px solid var(--brown);
+    border-radius: 6px;
+    margin: 0.5rem 0 1rem;
+}
+
+#filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+button {
+    background-color: var(--green);
+    color: var(--cream);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--gold);
+}
+
+/* Menu grid and cards */
+img {
+    max-width: 100%;
+}
+
+#menu-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.card {
+    background-color: var(--white);
+    border: 1px solid var(--gold);
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 0;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.price {
+    font-weight: bold;
+    color: var(--green);
+}
+
+/* Bigger screens */
+@media (min-width: 600px) {
+    #menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    #menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
