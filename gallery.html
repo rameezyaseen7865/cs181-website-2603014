@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai Corner - Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Chai Corner</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="menu-section">
+            <h2>Our Menu</h2>
+
+            <label for="search">Search the menu</label>
+            <input type="search" id="search" placeholder="Type a name, e.g. karak">
+
+            <div id="filters">
+                <button type="button" data-category="all">All</button>
+                <button type="button" data-category="chai">Chai</button>
+                <button type="button" data-category="snacks">Snacks</button>
+                <button type="button" data-category="desserts">Desserts</button>
+            </div>
+
+            <div id="menu-grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Chai Corner - a CS-181 project by Rameez Yaseen</p>
+    </footer>
+</body>
+</html>
