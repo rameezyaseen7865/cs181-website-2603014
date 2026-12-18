@@ -1,0 +1,36 @@
+/* Colour variables */
+:root {
+    --cream: #fff8ee;
+    --brown: #4a2c1a;
+    --green: #2f6b4f;
+    --gold: #c8863a;
+}
+
+/* Base styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--brown);
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--brown);
+    color: var(--cream);
+    padding: 1rem;
+}
+
+/* Main content */
+main {
+    padding: 1rem;
+}
+
+/* Footer */
+footer {
+    background-color: var(--green);
+    color: var(--cream);
+    text-align: center;
+    padding: 1rem;
+}
