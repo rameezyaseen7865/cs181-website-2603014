@@ -45,3 +45,18 @@ nav a {
     color: var(--cream);
     text-decoration: none;
 }
+/* Tables */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid var(--brown);
+    padding: 0.5rem;
+    text-align: left;
+}
+
+th {
+    background-color: var(--gold);
+}
