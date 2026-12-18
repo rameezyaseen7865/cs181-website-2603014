@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai Corner - Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Chai Corner</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact-section">
+            <h2>Reserve a Table or Send Feedback</h2>
+            <form id="contact-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+
+                <label for="reason">Reason</label>
+                <select id="reason" name="reason">
+                    <option value="">Choose one</option>
+                    <option value="reservation">Table reservation</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="event">Birthday or event booking</option>
+                </select>
+
+                <label for="date">Preferred date</label>
+                <input type="date" id="date" name="date">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+
+                <button type="submit">Send</button>
+                <p id="form-message"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Chai Corner - a CS-181 project by Rameez Yaseen</p>
+    </footer>
+</body>
+</html>
