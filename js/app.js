@@ -30,14 +30,34 @@ const showItems = (items) => {
     });
 };
 
+/* Search and filter */
+let allItems = [];
+let currentCategory = "all";
+
+const searchBox = document.getElementById("search");
+const filterButtons = document.querySelectorAll("#filters button");
+
+const applyFilters = () => {
+    const text = searchBox.value.trim().toLowerCase();
+    const filtered = allItems.filter((item) => {
+        const matchesCategory = currentCategory === "all" || item.category === currentCategory;
+        const matchesText = item.name.toLowerCase().includes(text);
+        return matchesCategory && matchesText;
+    });
+    showItems(filtered);
+    if (filtered.length === 0) {
+        menuGrid.textContent = "No items match your search.";
+    }
+};
+
 const loadItems = async () => {
     try {
         const response = await fetch("data/items.json");
         if (!response.ok) {
             throw new Error("Could not load the menu");
         }
-        const items = await response.json();
-        showItems(items);
+        allItems = await response.json();
+        showItems(allItems);
     } catch (error) {
         menuGrid.textContent = "Sorry, the menu could not be loaded.";
     }
@@ -45,4 +65,11 @@ const loadItems = async () => {
 
 if (menuGrid) {
     loadItems();
+    searchBox.addEventListener("input", applyFilters);
+    filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+            currentCategory = button.dataset.category;
+            applyFilters();
+        });
+    });
 }
