@@ -73,3 +73,34 @@ if (menuGrid) {
         });
     });
 }
+
+/* Contact form validation */
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+    const formMessage = document.getElementById("form-message");
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    contactForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const reason = document.getElementById("reason").value;
+        const message = document.getElementById("message").value.trim();
+
+        formMessage.classList.remove("success");
+        formMessage.classList.add("error");
+
+        if (name === "" || email === "" || reason === "" || message === "") {
+            formMessage.textContent = "Please fill in the name, email, reason and message fields.";
+        } else if (!emailPattern.test(email)) {
+            formMessage.textContent = "Please enter a valid email address.";
+        } else {
+            formMessage.classList.remove("error");
+            formMessage.classList.add("success");
+            formMessage.textContent = `Thank you, ${name}! We have received your message.`;
+            contactForm.reset();
+        }
+    });
+}
