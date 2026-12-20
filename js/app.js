@@ -104,3 +104,13 @@ if (contactForm) {
         }
     });
 }
+
+/* Mobile menu */
+const menuToggle = document.getElementById("menu-toggle");
+const mainNav = document.querySelector("nav");
+
+if (menuToggle && mainNav) {
+    menuToggle.addEventListener("click", () => {
+        mainNav.classList.toggle("open");
+    });
+}
