@@ -204,3 +204,18 @@ if (factButton && factText) {
         factNumber = (factNumber + 1) % facts.length;
     });
 }
+
+/* Open now badge */
+const openStatus = document.getElementById("open-status");
+
+if (openStatus) {
+    const now = new Date();
+    const day = now.getDay();
+    const hour = now.getHours();
+    const isWeekend = day === 0 || day === 6;
+    const opens = isWeekend ? 10 : 8;
+    const closes = isWeekend ? 24 : 23;
+    const isOpen = hour >= opens && hour < closes;
+    openStatus.textContent = isOpen ? "We are open now!" : "We are closed right now.";
+    openStatus.classList.add(isOpen ? "success" : "error");
+}
