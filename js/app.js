@@ -128,3 +128,24 @@ if (darkToggle) {
         localStorage.setItem("theme", isDark ? "dark" : "light");
     });
 }
+
+/* Footer year and back to top */
+const yearSpan = document.getElementById("year");
+
+if (yearSpan) {
+    yearSpan.textContent = new Date().getFullYear();
+}
+
+const topButton = document.createElement("button");
+topButton.id = "back-to-top";
+topButton.type = "button";
+topButton.textContent = "Back to top";
+document.body.append(topButton);
+
+window.addEventListener("scroll", () => {
+    topButton.classList.toggle("show", window.scrollY > 300);
+});
+
+topButton.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+});

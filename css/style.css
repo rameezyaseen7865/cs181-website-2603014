@@ -243,3 +243,15 @@ body.dark td {
 body.dark th {
     color: #2b1a10;
 }
+
+/* Back to top */
+#back-to-top {
+    display: none;
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+}
+
+#back-to-top.show {
+    display: block;
+}
