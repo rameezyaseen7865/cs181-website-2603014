@@ -149,3 +149,38 @@ window.addEventListener("scroll", () => {
 topButton.addEventListener("click", () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
 });
+
+/* Home page: greeting and chai of the day */
+const greeting = document.getElementById("greeting");
+
+if (greeting) {
+    const hour = new Date().getHours();
+    let timeOfDay = "evening";
+    if (hour < 12) {
+        timeOfDay = "morning";
+    } else if (hour < 18) {
+        timeOfDay = "afternoon";
+    }
+    greeting.textContent = `Good ${timeOfDay}! Ready for a cup of chai?`;
+}
+
+const pickButton = document.getElementById("chai-pick");
+const pickResult = document.getElementById("pick-result");
+
+if (pickButton && pickResult) {
+    pickButton.addEventListener("click", async () => {
+        try {
+            const response = await fetch("data/items.json");
+            if (!response.ok) {
+                throw new Error("Could not load the menu");
+            }
+            const items = await response.json();
+            const chaiItems = items.filter((item) => item.category === "chai");
+            const pick = chaiItems[Math.floor(Math.random() * chaiItems.length)];
+            pickResult.textContent = "";
+            pickResult.append(createCard(pick));
+        } catch (error) {
+            pickResult.textContent = "Sorry, please try again.";
+        }
+    });
+}
