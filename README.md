@@ -22,6 +22,7 @@ https://rameezyaseen7865.github.io/cs181-website-2603014/
 - Search box and category buttons using the array filter method (Week 12)
 - Menu data stored as JSON in data/items.json (Week 12)
 - Fun facts button on the About page and a chai of the day button on the Home page (Week 12)
+- Open now badge on the Home page, built on a feature branch and merged with a pull request (Week 12)
 - Menu cards built with fetch, async/await, createElement and textContent (Week 13)
 - Mobile menu button using classList.toggle (Week 13)
 - Dark mode saved with localStorage (Week 13)
