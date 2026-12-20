@@ -184,3 +184,23 @@ if (pickButton && pickResult) {
         }
     });
 }
+
+/* About page: fun facts */
+const factButton = document.getElementById("fact-button");
+const factText = document.getElementById("fact-text");
+
+if (factButton && factText) {
+    const facts = [
+        "The word chai comes from the Chinese word for tea, cha.",
+        "Masala chai simply means spiced tea.",
+        "Cardamom is often called the queen of spices.",
+        "Kashmiri chai gets its pink colour from slow brewing with a pinch of baking soda.",
+        "Tea is the second most popular drink in the world after water."
+    ];
+    let factNumber = 0;
+
+    factButton.addEventListener("click", () => {
+        factText.textContent = facts[factNumber];
+        factNumber = (factNumber + 1) % facts.length;
+    });
+}
